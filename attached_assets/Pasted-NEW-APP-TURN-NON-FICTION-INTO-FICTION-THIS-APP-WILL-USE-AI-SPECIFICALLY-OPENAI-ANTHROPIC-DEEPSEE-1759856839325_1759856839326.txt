@@ -1,0 +1,104 @@
+NEW APP
+TURN NON-FICTION INTO FICTION 
+THIS APP WILL USE AI (SPECIFICALLY OPENAI/ANTHROPIC/DEEPSEEK/PERPLEXITY) TO TURN NON-FICTION INTO FICTION. 
+
+USER HAS CHOICE OF WHICH LLM TO USE. 
+BUT OPENAI IS NOT CALLED OPENAI: IT IS CALLED ZHI 1. 
+ANTHROPIC IS NOT CALLED ANTHROPIC: IT IS CALLED ZHI 2. 
+DEEPSEEK IS NOT CALLED ANTHROPIC: IT IS CALLED ZHI 3. 
+PERPLEXITY IS NOT CALLED PERPLEXITY : IT IS CALLED ZHI 4. 
+
+WORKFLOW: THE USER ENTERS NON-FICTION THAT HE WANTS TO CONVERT TO FICTION. 
+HE ENTERS THIS TEXT IN BOX 1. 
+BOX 2 IS WHERE THE USER ENTERS CUSTOMIZED INSTRUCTIONS AS TO HOW HE WISHES TO CONVERT THE TEXT IN BOX 1 INTO FICTION. 
+USER DOES NOT HAVE TO PUT ANYTHING IN BOX SINCE IT WILL CONTAIN DEFAULT INSTRUCTIONS, ALONG THE LINES OF: CONVERT INTO CONCISE AND IMPACTFUL SHORT STORY IN THE STYLE OF AESOP OR O'HENRY OR ROD SERLING. 
+HOWEVER, THE USER HAS THE OPTION OF PUTTING HIS OWN INSTRUCTIONS INTO BOX 2 IF HE WISHES. THESE INSTRUCTIONS CAN CONCERN STYLE; THEY CAN CONCERN PLOT; THEY CAN CONCERN LENGTH; THEY CAN CONCERN ANY OTHER RELEVANT PARAMETER. 
+THE USER CAN ENTER TEXT INTO BOX 1 EITHER BY TYPING, COPYING-AND-PASTING, UPLOADING (TXT,PDF,WORD).
+
+BOX 3 IS A STYLE SAMPLE BOX. 
+THE TEXT IN THIS BOX WILL DETERMINE THE STYLE OF THE REWRITE. 
+THE USER DOES NOT HAVE TO PUT TEXT INTO THIS BOX; IT WILL CONTAIN A DEFAULT STYLE SAMPLE. 
+BUT THE USER CAN PUT TEXT INTO THIS BOX (BY COPYING AND PASTING, TYPING, UPLOADING (PDF/WORD/TXT). 
+MOREOVER, THERE WILL BE A PRE-SET LIST OF STYLE SAMPLES FROM WHICH THE USER CAN CHOOSE. 
+
+BOX 4 IS THE OUTPUT BOX. 
+THIS IS WHERE THE REWRITE GOES. 
+THE USER CAN DOWNLOAD THE REWRITE (AS TXT/WORD/PDF). THE USER CAN ALSO COPY IT (BY USING DEDICATED COPY BUTTON ON TOP OF BOX 4). 
+
+
+AFTER THE USER ENTERS THE TEXT HE WISHES TO CONVERT (AND, IF HE SO CHOOSES, ENTERS CUSTOM INSTRUCTIONS AND/OR STYLE SAMPLE), HE HITS A "FICTIONALIZE" BUTTON, WHICH GENERATES THE REWRITE. 
+
+ABOVE BOX 4, THERE IS A "REWRITE OUTPUT" BUTTON/FUNCTION. THIS REWRITES THE REWRITE; IT DOES NOT REWRITE THE ORIGINAL TEXT. 
+THE USER CAN ENTER CUSTOM INSTRUCTIONS FOR THIS FUNCTION. FOR EXAMPLE, HE CAN SAY "I LIKE SUCH AND SUCH ABOUT THE REWRITE, BUT I DON'T LIKE THUS AND SUCH; AND I WANT YOU TO CHANGE THIS BY MAKING THE CHARACTER BE SMARTER..." 
+
+EACH OF BOXES 1, 2, 3, AND 4 IS TO BE NICE AND BIG. THE USER MUST NOT STRAIN HIS EYES. 
+EACH OF THESE BOXES IS TO BE SCROLLABLE. 
+
+AT THE BOTTOM OF THE APP, THERE IS TO BE AN AI-INTERFACE. HERE THE USER CAN CONVERSE WITH ZHI1/ETC. (OPENAI/ETC.) FREELY, EXACTLY AS HE WOULD WITH CHATGPT/CLAUDE/ETC.  
+
+THE USER MUST HAVE THE ABILITY TO MOVE CONTENT DIRECTLY FROM THE AI CHAT AT THE BOTTOM TO BOX 1. THIS IS BECAUSE THE USER MAY WANT TO USE THE AI TO GENERATE TEXT THAT HE WANTS TO CONVERT TO FICTION; SO HE NEEDS TO HAVE AN EASY WAY TO SEND IT TO THE INPUT BOX. 
+
+THE USER MUST HAVE THE ABILITY TO MOVE CONTENT FROM BOX 4 (THE OUTPUT BOX) TO THE AI CHAT AT THE BOTTOM. THIS IS BECAUSE HE MAY WANT TO ASK THE AI TO EVALUATE OR MODIFY THE REWRITE. 
+
+WRITING STYLE SAMPLES (TO FUNCTION AS PRESETS FROM WHICH THE USER CAN CHOOSE VIA DROPDOWN MENU):
+
+1. Romantic Descriptive (Mary Shelley, Frankenstein, 1818)
+
+It was on a dreary night of November that I beheld the accomplishment of my toils. With an anxiety that almost amounted to agony, I collected the instruments of life around me, that I might infuse a spark of being into the lifeless thing that lay at my feet. It was already one in the morning; the rain pattered dismally against the panes, and my candle was nearly burnt out, when, by the glimmer of the half-extinguished light, I saw the dull yellow eye of the creature open.
+
+2. American Realist (Mark Twain, The Adventures of Huckleberry Finn, 1884)
+
+You don’t know about me without you have read a book by the name of The Adventures of Tom Sawyer; but that ain’t no matter. That book was made by Mr. Mark Twain, and he told the truth, mainly. There was things which he stretched, but mainly he told the truth. That is nothing. I never seen anybody but lied one time or another, without it was Aunt Polly, or the widow, or maybe Mary.
+
+3. Psychological Gothic (Edgar Allan Poe, “The Tell-Tale Heart,” 1843)
+
+True! — nervous — very, very dreadfully nervous I had been and am; but why will you say that I am mad? The disease had sharpened my senses — not destroyed — not dulled them. Above all was the sense of hearing acute. I heard all things in the heaven and in the earth. I heard many things in hell. How, then, am I mad? Listen! and observe how healthily — how calmly — I can tell you the whole story.
+
+4. Victorian Social Satire (Charles Dickens, Bleak House, 1853)
+
+London. Michaelmas term lately over, and the Lord Chancellor sitting in Lincoln’s Inn Hall. Implacable November weather. As much mud in the streets as if the waters had but newly retired from the face of the earth, and it would not be wonderful to meet a Megalosaurus, forty feet long or so, waddling like an elephantine lizard up Holborn Hill.
+
+5. Mystery/Detective (Arthur Conan Doyle, “A Scandal in Bohemia,” 1891)
+
+To Sherlock Holmes she is always the woman. I have seldom heard him mention her under any other name. In his eyes she eclipses and predominates the whole of her sex. It was not that he felt any emotion akin to love for Irene Adler. All emotions, and that one particularly, were abhorrent to his cold, precise but admirably balanced mind.
+
+6. Modernist Precision (Henry James, The Turn of the Screw, 1898)
+
+The story had held us, round the fire, sufficiently breathless, but except the obvious remark that it was gruesome, as on Christmas Eve in an old house a strange tale should essentially be, I remember no comment uttered till somebody happened to say that it was the only case he had met in which such a visitation had fallen on a child.
+
+7. Symbolic Allegory (Nathaniel Hawthorne, “Young Goodman Brown,” 1835)
+
+He had taken a dreary road, darkened by all the gloomiest trees of the forest, which barely stood aside to let the narrow path creep through, and closed immediately behind. It was all as lonely as could be; and there is this peculiarity in such a solitude, that the traveller knows not who may be concealed by the innumerable trunks and the thick boughs overhead.
+
+8. Adventure Narrative (Robert Louis Stevenson, Treasure Island, 1883)
+
+I remember him as if it were yesterday, as he came plodding to the inn door, his sea-chest following behind him in a hand-barrow — a tall, strong, heavy, nut-brown man, his tarry pigtail falling over the shoulder of his soiled blue coat, his hands ragged and scarred, with black, broken nails, and the sabre cut across one cheek, a dirty, livid white.
+
+9. Domestic Realism (Jane Austen, Pride and Prejudice, 1813)
+
+It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of someone or other of their daughters.
+
+10. Dark Allegorical Satire (Franz Kafka, The Metamorphosis, 1915 — English translation published pre-1929)
+
+When Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a gigantic insect. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arching ridges into stiff sections. The bedding was hardly able to cover it and seemed ready to slide off any moment.
+
+11. Moral Fable (Aesop, “The Fox and the Grapes,” 6th century B.C.E.)
+
+A hungry fox saw some fine bunches of grapes hanging from a vine that was trained along a high trellis, and did his best to reach them by jumping as high as he could into the air. But it was all in vain, for they were just out of reach; so at last he had to give up, and walked away with an air of dignity and unconcern, remarking, “I thought those grapes were ripe, but I see now they are quite sour.”
+
+12. Urban Irony (O. Henry, “The Gift of the Magi,” 1905)
+
+There was nothing to do but flop down on the shabby little couch and howl. So Della did it. Which instigates the moral reflection that life is made up of sobs, sniffles, and smiles, with sniffles predominating. While the mistress of the home is gradually subsiding from the first stage to the second, take a look at the home. A furnished flat at $8 per week. It did not exactly beggar description, but it certainly had that word on the lookout for the mendicancy squad.
+
+13. Scientific Romance (H. G. Wells, The Time Machine, 1895)
+
+I told some of you last Thursday of the principles of the Time Machine, and showed you the actual thing itself, incomplete in the workshop. There it is now, a little travel-worn, truly; and one of the ivory bars is cracked, and a brass rail bent, but the rest of it’s sound enough. I came back last night, and am bringing the machine to a full stop here. I assure you it’s all right—perfectly all right.
+
+14. Moral Realism (Leo Tolstoy, “How Much Land Does a Man Need?” 1886)
+
+“Land is the one thing we need,” said Pahom. “If I had plenty of land, I shouldn’t fear the Devil himself.” The Devil, who happened to be sitting behind the stove, heard all this and was delighted. “All right,” he thought, “we shall have a tussle. I’ll give him land enough; and by means of that land I will get him into my power.”
+
+15. Wilderness Epic (Jack London, The Call of the Wild, 1903)
+
+Buck did not read the newspapers, or he would have known that trouble was brewing, not alone for himself, but for every tide-water dog, strong of muscle and with warm, long hair, from Puget Sound to San Diego. Because men, groping in the Arctic darkness, had found a yellow metal, and because steamship and transportation companies were booming the find, thousands of men were rushing into the Northland.
+ 
