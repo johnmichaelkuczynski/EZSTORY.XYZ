@@ -555,6 +555,18 @@ export default function Home() {
         </div>
       </main>
 
+      <footer className="border-t mt-8">
+        <div className="container mx-auto px-6 py-6 text-center text-sm text-muted-foreground">
+          Contact:{" "}
+          <a
+            href="mailto:zhi@zhicourses.org"
+            className="text-primary hover:underline"
+            data-testid="link-contact-email"
+          >
+            zhi@zhicourses.org
+          </a>
+        </div>
+      </footer>
     </div>
   );
 }
